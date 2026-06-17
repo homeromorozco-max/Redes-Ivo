@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input
+     class="Opcion" 
+     id="Palabra"
+    type="text"
+    placeholder="Inputea lo que quieras"
+    >
+    <button id="boton" class="boton">Agregar palabra a la lista</button>
+
+    
+    <ul class="Texto" id="Loquehayeninput">
+
+    </ul>
+    <script>
+     boton.addEventListener('click',()=> {
+        let Parrafo = Palabra.value
+        Loquehayeninput.innerHTML += '<li>'+Palabra.value+'</li>'
+
+     })
+
+
+    </script>
+</body>
+</html>
